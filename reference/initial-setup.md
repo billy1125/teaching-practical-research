@@ -39,7 +39,7 @@ tpr-guiding-principle/     # 綱領（所有計畫共用）：TPR 基本精神�
 writing-style/             # 撰寫風格（所有計畫共用）：作者筆法摘要 personal-voice.md 與相關素材；內容不進版控，僅保留空資料夾
 reference/                 # 參考：核心規則（rules.md）、輸出格式（report-format.md）、學術討論（academic.md）、本一次性設定說明（initial-setup.md）
 drafts/                    # 計畫資料夾的上層；除 .gitkeep 與 _template/ 外預設不進版控
-├── _template/             #   新計畫範本：PROJECT.md、research-material/、history/
+├── _template/             #   新計畫範本：PROJECT.md、MEMO.md、LOG.md、appendix/、history/
 └── <計畫資料夾>/           #   每份計畫一個，名稱由使用者自訂（例如 TPR-2026/），結構同 _template/
 .claude/skills/            # 技能：source-document-extraction、passage-editing-zh、speak-academic-tw
 ```

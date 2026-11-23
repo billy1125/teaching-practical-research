@@ -67,9 +67,9 @@ git clone https://github.com/billy1125/teaching-practical-research.git
 
 1. **建立計畫資料夾**：把 `drafts/_template/` 複製成 `drafts/<計畫資料夾>/`，名稱自訂。
 2. **填 `PROJECT.md`**：題目、年度、學門、摘要、關鍵字、課程場域、素材來源、產出設定。
-3. **放素材**：研究發想放該計畫的 `research-material/`；新年度的徵件說明 PDF 用 `source-document-extraction` 抽成 `.md` 後放進 `tpr-guiding-principle/`。
+3. **放素材**：研究發想與參考資料放該計畫的 `appendix/`；新年度的徵件說明 PDF 用 `source-document-extraction` 抽成 `.md` 後放進 `tpr-guiding-principle/`。
 4. **（建議）放入筆法摘要**：把自己的筆法摘要放在 `writing-style/personal-voice.md`。
-5. **開始寫**：指定要寫哪一節，Claude 依綱領、`PROJECT.md` 與研究素材撰寫，草稿寫入該計畫資料夾，舊版移入 `history/`。
+5. **開始寫**：指定要寫哪一節，Claude 依綱領、`PROJECT.md` 與參考資料撰寫，草稿寫入該計畫資料夾，舊版移入 `history/`。
 
 ## 🗣️ 常用指令速查 / Command Cheatsheet
 
@@ -100,7 +100,9 @@ teaching-practical-research/
 ├── drafts/
 │   ├── _template/               # 新計畫範本，複製改名即可（進版控）
 │   │   ├── PROJECT.md           #   計畫基本資料
-│   │   ├── research-material/   #   研究素材
+│   │   ├── MEMO.md              #   待決策、待釐清與待補資料
+│   │   ├── LOG.md               #   草稿的版本變更摘要
+│   │   ├── appendix/            #   參考資料
 │   │   └── history/             #   舊版草稿
 │   └── <計畫資料夾>/             # 你的計畫（git-ignored 私人）
 └── .claude/

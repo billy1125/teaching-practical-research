@@ -10,9 +10,9 @@
 
 | 內容類型 | 唯一來源 |
 | --- | --- |
-| 文獻的作者、年份、標題、發現 | 計畫資料夾的 `research-material/`，以及 `PROJECT.md` 指定的文獻檔 |
+| 文獻的作者、年份、標題、發現 | 計畫資料夾的 `appendix/`，以及 `PROJECT.md` 指定的文獻檔 |
 | 課程事實（週次、配分、規準、題目、系統） | 計畫資料夾 `PROJECT.md` 的「課程場域」一節，以及該節列出的課程文件 |
-| 研究構想、主題、年度規劃 | 計畫資料夾的 `research-material/` |
+| 研究構想、主題、年度規劃 | 計畫資料夾的 `appendix/` |
 | 徵件規範、格式、頁數、體例 | `tpr-guiding-principle/` |
 
 不在上述來源中的資訊，一律標記為待補（見 `reference/report-format.md` 的〔待補〕與 `TODO(cite)`／`TODO(confirm)`），**不得**用記憶或常識填補，即使該資訊在該領域「理所當然」。
